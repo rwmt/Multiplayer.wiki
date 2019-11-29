@@ -1,0 +1,11 @@
+Welcome to the Multiplayer wiki!
+
+Discord: https://discord.gg/S4bxXpv
+***
+Downloads:
+
+Github: https://github.com/rwmt/Multiplayer/releases
+
+Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297
+
+***
