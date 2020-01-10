@@ -1,5 +1,3 @@
-# Installation
-
 ## Steam Workshop
 https://steamcommunity.com/sharedfiles/filedetails/?id=1752864297
 
