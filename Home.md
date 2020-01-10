@@ -1,4 +1,4 @@
-Welcome to the Multiplayer wiki, currently maintained by Swept
+Welcome to the Rimworld Multiplayer wiki, currently maintained by Swept
 
 Discord: https://discord.gg/S4bxXpv
 
