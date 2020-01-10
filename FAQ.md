@@ -1,48 +1,44 @@
-**How do I install this thing?**                                                                                       
-       **I've installed the mod, but don't have the Multiplayer button in the main menu. What to do?**                  
-       See [Installation](https://github.com/rwmt/Multiplayer/wiki/Installation)
+**Is the mod dead?**
+    No. There will be a formal announcement if the mod ever dies. No-progress does not mean the death of the mod. The mod is developed by the community, who all have lives outside of the mod. If you want something in the mod so badly, code it yourself! We accept any constructive PRs.
 
-**Is the mod available through Steam?**                                                                                 
-       Not yet. A Workshop release will be available after the mod gets more stable.
+**What happened to Zetrith?**
+   Shot dead by 8623 Krekka
 
-**Does it work between different operating systems?**                                                                  
-       Yes, there should be no problems with cross-os games.
+**How can players connect?**
+   Players can connect through Steam, LAN, or Direct. To use direct connect, portforward 30502 through UDP or use a software like Hamachi.
 
-**Is it one faction only?**                                                                                       
-       Currently everyone is cooperatively playing exactly the same game, with same maps, in the same faction.          
-       Two player factions fighting will be more difficult to implement, because the game is hard coded in many places to only support one user-controlled faction. Nonetheless, PVP is still one of the main goals.
+**Is there PVP? Can I make a seperate faction?**
+   Currently everyone is cooperatively playing exactly the same game, with same maps, in the same faction. You can create multiple colonies.
 
-**Are mods supported?**                                                                                                 
-       See [Mod support](https://github.com/rwmt/Multiplayer/wiki/Mod-support)
+**Can mods be used in Multiplayer?**
+   Yes, but not all mods will work in multiplayer. Check out the spreadsheet in #welcome or use the #mod-check channel to find compatible mods. When playing a "modpack", all players need to use the same load order and also the host has to share their Mod_ configs with the other players. (See bottom of this for tutorial)
 
-**How do I save a multiplayer game?**                                                                                   
-          You can save using the "Save replay" button in ESC menu or using the /autosave chat command. You can also wait for the regular autosave.                                                                                       
-          Multiplayer saves are called replays and are separate from the vanilla ones. They are listed under the Host tab in the main Multiplayer menu.
+**What do the numbers on the mod spreadsheet/website mean?**
+   0 means untested, 1 means unplayable, 2 is major issues, 3 is minor issues, and 4 is no problems.
 
-**Is dev mode supported in multiplayer?**                                                                            
-      [Debug mode](https://github.com/rwmt/Multiplayer/wiki/Debug-mode) is available since version 0.4.
+**What is a save replay?**
+   A multiplayer save game. 
 
-**Is the storyteller enabled?**                                                                                        
-      Yes.
+**Can I change my ingame username?**
+   Yes, your name can be changed under options, mod settings, Multiplayer - Show Settings.
 
-**Can I change my ingame username?**                                                                                    
-      The username can be changed in the mod options.
+**Can I play singleplayer with the mod enabled?**
+   Yes, this should not cause any problems even with a lot of other mods enabled even if they are marked as incompatible.
 
-**Can I play singleplayer with the mod enabled?**                                                              
-      Singleplayer games should be unaffected.
-      Disabled features will remain disabled in this case. But only if you host.
+**Which RimWorld version should I be using?**
+   Current Version, or anything above 1.0
 
-**Which RimWorld version should I be using?**                                                                           
-      The same one as the host. The latest version is always recommended though.
+**What is the maximum amount of players that can be online?**
+   We recommend 8 players max, but there is no limit.
 
-**What is the maximum amount of players online?**                                                                       
-      The mod is very lightweight and the number is probably quite big, but the default and recommended max is 8.
+**Why does simulating take so long?**
+   Simulations takes place from the last autosave made, so if you do /autosave in chat before saving a replay or someone connects to your game it will speed up the simulation time. The same applies to resyncing, so if the host forces an autosave before someone resyncs it will also speed up their simulation time.
 
-**Where can I find X on my computer?**                                                                                  
-      For Windows:
-* RimWorld installation: C:\Program Files (x86)\Steam\steamapps\common\RimWorld\
-* Game's log file: [rimworld]\RimWorldWin64_Data\output_log.txt
-* Arbiter's log file: [rimworld]\arbiter_log.txt
-* Game's data (saves, replays and desync files): %USERPROFILE%\AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\
+**Can I donate to the project?**
+   Yes, https://ko-fi.com/L4L1117BB
 
-Note that log files reset on game's startup.
+**How do I convert a Multiplayer game back to Singleplayer?**
+   On the main menu click Multiplayer, select the save you want to convert and click watch. After watching it, select the time you want and click menu then "convert to singleplayer". It should show up in your singleplayer folder after that.
+
+**How to clean a dirty core folder?**
+  This method can help you if you're having trouble loading Rimworld or in resolving Desync issues. Go to your Rimworld install folder > Mods > Core and delete the Core folder. Then, verify Rimworld's game files in Steam.
