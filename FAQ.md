@@ -35,7 +35,7 @@
    Simulations takes place from the last autosave made, so if you do /autosave in chat before saving a replay or someone connects to your game it will speed up the simulation time. The same applies to resyncing, so if the host forces an autosave before someone resyncs it will also speed up their simulation time.
 
 **Can I donate to the project?**
-   Not the project itself, but you can donate to one of our head here https://ko-fi.com/notfood
+   Not the project itself, but you can donate to one of our head devs [here](https://ko-fi.com/notfood).
 
 **How do I convert a Multiplayer game back to Singleplayer?**
    On the main menu click Multiplayer, select the save you want to convert and click watch. After watching it, select the time you want and click menu then "convert to singleplayer". It should show up in your singleplayer folder after that.
